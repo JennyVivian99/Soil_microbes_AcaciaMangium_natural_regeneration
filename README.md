@@ -1,6 +1,6 @@
 # Code and metadata for the analysis of the soil fungi and bacteria communities
 
-This code is part of [INSERT PUBLICATION WHEN DONE] and was created for the analysis of the soil microbial community of different _Acacia mangium_ plantations, compared to reference states of _Imperata cylindrica_ grasslands and remnant forests, all located in the Philippines. Data collection methods are described in [PUBLICATION].
+This code is part of [Recovery of soil microbiota in naturally regenerating Acacia mangium ecosystems](https://doi.org/10.7717/peerj.21048) and was created for the analysis of the soil microbial community of different _Acacia mangium_ plantations, compared to reference states of _Imperata cylindrica_ grasslands and remnant forests, all located in the Philippines. Data collection methods are described in [Recovery of soil microbiota in naturally regenerating Acacia mangium ecosystems](https://doi.org/10.7717/peerj.21048).
 
 Analyses are organised in separate folders for fungi and bacteria communities, with the related metadata provided. The analyses are conducted using the sequences obtained and processed through DADA2, as described in the publication.
 Raw data for both fungi and bacteria can be found in the NCBI Short Read Archive under the BioProject ID and accession number PRJNA1295595.
